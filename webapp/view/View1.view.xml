@@ -5,6 +5,7 @@
     <content>
         <Text id="_IDGenText" text="hello!!!!!!!!!!!!!!!!"></Text>
         	<Button id="_IDGenButton" text="Click" press="onPress" />
+            <Button id="_IDGenButton1" text="onn" press="onPress" />
              </content>
     </Page>
 </mvc:View>
