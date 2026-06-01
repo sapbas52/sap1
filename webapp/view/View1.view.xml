@@ -1,0 +1,10 @@
+<mvc:View controllerName="project2.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+    <content>
+        <Text id="_IDGenText" text="hello!!!!!!!!!!!!!!!!"></Text>
+        	<Button id="_IDGenButton" text="Click" press="onPress" />
+             </content>
+    </Page>
+</mvc:View>
